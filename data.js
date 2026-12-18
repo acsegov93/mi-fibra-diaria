@@ -1,4 +1,4 @@
-const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
+const db=[["Aguacate", "Frutas", "171705", 6.7, {"pieza mediana": 150, "pieza de 100 g": 100, "pieza": 201, "taza": 150}],
 ["Manzana con cáscara", "Frutas", "171688", 2.4, {"taza": 125.0, "pieza mediana": 182.0}],
 ["Frambuesas", "Frutas", "167755", 6.5, {"taza": 123.0}],
 ["Pera con cáscara", "Frutas", "169118", 3.1, {"taza": 140.0, "pieza mediana": 178.0}],
@@ -14,10 +14,10 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Ciruelas pasas", "Frutas", "168162", 7.1, {"taza": 174.0, "pieza": 9.5}],
 ["Higos secos", "Frutas", "174665", 9.8, {"taza": 149.0, "pieza": 8.4}],
 ["Duraznos secos", "Frutas", "169934", 8.2, {"taza": 160.0, "mitad": 13}],
-["Uvas pasas sin semilla", "Frutas", "168165", 4.5, {"taza": 165.0}],
+["Uvas pasas oscuras sin semilla", "Frutas", "168165", 3.68, {"taza": 165.0}],
 ["Pera asiática", "Frutas", "168177", 3.6, {"pieza": 122.0}],
 ["Granada (semillas)", "Frutas", "169134", 4.0, {"taza": 174.0}],
-["Kiwi verde", "Frutas", "168153", 3.0, {"taza": 180.0, "pieza": 69.0}],
+["Kiwi verde pelado", "Frutas", "168153", 2.13, {"taza": 180.0, "pieza": 69.0}],
 ["Naranja", "Frutas", "169097", 2.4, {"taza": 180.0, "pieza": 131.0}],
 ["Mandarina", "Frutas", "169105", 1.8, {"taza": 195.0, "pieza mediana": 88.0}],
 ["Durazno", "Frutas", "169928", 1.5, {"taza": 154.0, "pieza mediana": 150.0}],
@@ -28,7 +28,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Uvas", "Frutas", "174683", 0.9, {"taza": 151.0}],
 ["Tuna", "Frutas", "167750", 3.6, {"taza": 149.0, "pieza": 103.0}],
 ["Toronja rosada", "Frutas", "174673", 1.6, {"taza": 230.0, "pieza": 246.0}],
-["Maracuyá", "Frutas", "169108", 10.4, {"taza": 236.0, "pieza": 18.0}],
+["Maracuyá (pulpa con semillas)", "Frutas", "169108", 10.4, {"taza": 236.0, "pieza": 18.0}],
 ["Chabacano", "Frutas", "171697", 2.0, {"taza": 155.0}],
 ["Dátiles Medjool", "Frutas", "168191", 6.7, {"pieza": 24}],
 ["Cerezas", "Frutas", "171719", 2.1, {"taza": 138.0}],
@@ -138,7 +138,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Moras azules congeladas sin azúcar", "Frutas", "173950", 2.7, {"taza": 155.0}],
 ["Fresas congeladas sin azúcar", "Frutas", "168173", 2.1, {"taza": 221.0}],
 ["Frambuesas congeladas sin azúcar", "Frutas", "168209", 4.3, {"taza": 140.0}],
-["Arándanos rojos deshidratados endulzados", "Frutas", "171723", 5.3, {"taza": 160.0}],
+["Arándanos rojos deshidratados endulzados", "Frutas", "171723", 4.36, {"taza": 160.0}],
 ["Chabacanos secos (orejones)", "Frutas", "173941", 7.3, {"taza": 130.0}],
 ["Jugo de naranja natural", "Bebidas", "169098", 0.2, {"taza": 248.0, "pieza": 86.0}],
 ["Cilantro fresco", "Verduras", "169997", 2.8, {"taza": 16.0}],
@@ -175,7 +175,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Aceitunas verdes en salmuera", "Verduras", "169096", 3.3, {}],
 ["Frijoles amarillos cocidos", "Leguminosas", "173752", 10.4, {"taza": 177.0}],
 ["Frijoles rosados cocidos", "Leguminosas", "175198", 5.3, {"taza": 169.0}],
-["Frijoles negros en lata con líquido", "Leguminosas", "175238", 6.9, {"taza": 240.0}],
+["Frijoles negros en lata bajos en sodio", "Leguminosas", "175238", 6.9, {"taza": 240.0}],
 ["Frijoles pintos en lata con líquido", "Leguminosas", "175201", 4.6, {"taza": 240.0}],
 ["Garbanzos en lata escurridos", "Leguminosas", "173800", 6.4, {}],
 ["Tofu firme con calcio", "Leguminosas", "172475", 2.3, {"taza": 252.0}],
@@ -184,11 +184,11 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Tortilla de harina de trigo", "Cereales", "167535", 2.4, {"tortilla": 49.0}],
 ["Tortilla de harina integral", "Cereales", "174081", 9.8, {"tortilla": 41.0}],
 ["Totopos horneados sin grasa", "Cereales", "168859", 5.3, {}],
-["Harina de maíz blanco para masa", "Cereales", "169696", 6.4, {"taza": 114.0}],
+["Harina de maíz para masa (blanca o amarilla)", "Cereales", "169696", 7.04, {"taza": 114.0}],
 ["Maíz pozolero blanco en lata", "Cereales", "169701", 2.5, {"taza": 165.0}],
 ["Maíz pozolero amarillo en lata", "Cereales", "169752", 2.5, {"taza": 160.0}],
 ["Pan francés tipo baguette", "Cereales", "172675", 2.2, {}],
-["Harina de trigo integral", "Cereales", "168893", 10.7, {"taza": 120.0}],
+["Harina de trigo integral sin enriquecer", "Cereales", "168893", 10.6, {"taza": 120.0}],
 ["Harina de arroz blanco", "Cereales", "169714", 2.4, {"taza": 158.0}],
 ["Fideos de arroz cocidos", "Cereales", "168914", 1.0, {"taza": 176.0}],
 ["Trigo sarraceno cocido", "Cereales", "170686", 2.7, {"taza": 168.0}],
@@ -261,7 +261,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Té negro preparado sin azúcar", "Bebidas", "173227", 0.0, {"taza": 237.0}],
 ["Té verde preparado sin azúcar", "Bebidas", "171917", 0.0, {"taza": 245.0}],
 ["Agua de coco natural", "Bebidas", "170174", 1.1, {"taza": 240.0}],
-["Leche de coco sin azúcar (pulpa exprimida)", "Bebidas", "170172", 2.2, {"taza": 240.0}],
+["Leche de coco sin azúcar (pulpa exprimida)", "Bebidas", "170172", 2.2, {"taza": 240, "cucharada": 15}],
 ["Bebida de almendra sin azúcar", "Bebidas", "174832", 0.2, {"taza": 262.0}],
 ["Jugo de manzana sin azúcar añadida", "Bebidas", "173933", 0.2, {"taza": 248.0}],
 ["Jugo de uva sin azúcar añadida", "Bebidas", "173042", 0.2, {"taza": 253.0}],
@@ -292,7 +292,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Tomates deshidratados", "Despensa", "168567", 12.3, {}],
 ["Canela molida", "Despensa", "171320", 53.1, {"cucharadita": 2.6, "cucharada": 7.8}],
 ["Pimienta negra", "Despensa", "170931", 25.3, {"cucharada": 6.9}],
-["Orégano seco", "Despensa", "171328", 42.5, {}],
+["Orégano seco en hojas", "Despensa", "171328", 42.5, {"cucharadita": 1}],
 ["Comino", "Despensa", "170923", 10.5, {"cucharada": 6.0}],
 ["Cúrcuma molida", "Despensa", "172231", 22.7, {"cucharadita": 3.0, "cucharada": 9.4}],
 ["Ajo en polvo", "Despensa", "171325", 9.0, {"cucharadita": 3.1, "cucharada": 9.7}],
@@ -322,14 +322,14 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Manzana Golden Delicious con piel", "Frutas", "168202", 2.4, {"taza": 109.0, "pieza mediana": 169.0}],
 ["Pera Bartlett", "Frutas", "167776", 3.1, {"taza": 140.0, "pieza mediana": 177.0}],
 ["Pera Bosc", "Frutas", "167778", 3.1, {"taza": 140.0, "pieza mediana": 179.0}],
-["Pera Anjou verde", "Frutas", "167779", 3.1, {"taza": 140.0, "pieza mediana": 202.0}],
+["Pera Anjou verde con cáscara", "Frutas", "167779", 2.64, {"taza": 140.0, "pieza mediana": 202.0}],
 ["Naranja Valencia", "Frutas", "169916", 2.5, {"taza": 180.0, "pieza": 121.0}],
 ["Naranja de ombligo", "Frutas", "169917", 2.2, {"taza": 165.0, "pieza": 140.0}],
 ["Toronja blanca", "Frutas", "174676", 1.1, {"taza": 230.0, "pieza": 236.0}],
 ["Guayaba fresa", "Frutas", "173045", 5.4, {"taza": 244.0, "pieza": 6.0}],
 ["Plátano macho amarillo crudo", "Frutas", "169130", 1.7, {"taza": 148.0}],
 ["Plátano deshidratado", "Frutas", "173945", 9.9, {"taza": 100.0, "cucharada": 6.2}],
-["Pasas doradas", "Frutas", "168164", 3.3, {"taza": 165.0}],
+["Pasas doradas", "Frutas", "168164", 3.01, {"taza": 165.0}],
 ["Dátiles Deglet Noor", "Frutas", "171726", 8.0, {"taza": 147.0}],
 ["Pera deshidratada", "Frutas", "169121", 7.5, {"taza": 180.0}],
 ["Manzana deshidratada", "Frutas", "171691", 8.7, {"taza": 86.0}],
@@ -392,7 +392,7 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Croissant de mantequilla (cuernito)", "Cereales", "174987", 2.6, {"pieza mediana": 57.0}],
 ["Arroz integral de grano medio cocido", "Cereales", "168875", 1.8, {"taza": 195.0}],
 ["Pasteles de arroz integral sin sal", "Cereales", "170250", 4.2, {}],
-["Harina de avena", "Cereales", "169741", 6.5, {"taza": 104.0}],
+["Harina de avena con menos salvado", "Cereales", "169741", 6.5, {"taza": 104.0}],
 ["Harina de arroz integral", "Cereales", "168898", 4.6, {"taza": 158.0}],
 ["Fécula de maíz (maicena)", "Cereales", "169698", 0.9, {"taza": 128.0}],
 ["Harina blanca de trigo", "Cereales", "168894", 2.7, {"taza": 125.0}],
@@ -590,3 +590,57 @@ const db=[["Aguacate", "Frutas", "171705", 6.7, {"taza": 150.0, "pieza": 201}],
 ["Piña", 100.0, "169124"],
 ["Pepino con cáscara", 80.0, "168409"],
 ["Apio crudo", 40.0, "169988"]]]];
+
+// Food IDs remain stable for local history. Only these values use a newer USDA nutrient profile.
+const nutrientSource = {
+  "168893": "790085",
+  "171723": "2758976",
+  "168165": "2758980",
+  "169696": "2710835",
+  "168153": "2710831",
+  "168164": "2758979",
+  "167779": "2710836"
+};
+
+// Initial measures are examples. The user can always change the amount.
+const initialMeasures = {
+  "171705": [0.5, "pieza mediana"], // Aguacate
+  "169108": [1, "pieza"], // Maracuyá (pulpa con semillas)
+  "170170": [28.35, "g"], // Coco seco sin azúcar
+  "174665": [40, "g"], // Higos secos
+  "169121": [40, "g"], // Pera deshidratada
+  "173045": [100, "g"], // Guayaba fresa
+  "169934": [40, "g"], // Duraznos secos
+  "167759": [100, "g"], // Chicozapote
+  "168893": [30, "g"], // Harina de trigo integral sin enriquecer
+  "171328": [1, "cucharadita"], // Orégano seco en hojas
+  "168162": [40, "g"], // Ciruelas pasas
+  "169722": [15, "g"], // Salvado de trigo
+  "171726": [40, "g"], // Dátiles Deglet Noor
+  "171646": [0.25, "taza"], // Granola casera
+  "171714": [100, "g"], // Fruta del pan
+  "173945": [40, "g"], // Plátano deshidratado
+  "167760": [100, "g"], // Zapote mamey
+  "173941": [40, "g"], // Chabacanos secos (orejones)
+  "174275": [15, "g"], // Harina de soya desgrasada
+  "173044": [1, "pieza"], // Guayaba
+  "171723": [40, "g"], // Arándanos rojos deshidratados endulzados
+  "168484": [1, "pieza mediana"], // Camote hervido sin piel
+  "168892": [15, "g"], // Germen de trigo
+  "171691": [40, "g"], // Manzana deshidratada
+  "168165": [40, "g"], // Uvas pasas oscuras sin semilla
+  "167761": [100, "g"], // Guanábana (pulpa)
+  "169696": [30, "g"], // Harina de maíz para masa (blanca o amarilla)
+  "168898": [30, "g"], // Harina de arroz integral
+  "168872": [15, "g"], // Salvado de avena seco
+  "170169": [0.25, "taza"], // Coco fresco (pulpa)
+  "169134": [0.5, "taza"], // Granada (semillas)
+  "169741": [30, "g"], // Harina de avena con menos salvado
+  "168483": [1, "pieza mediana"], // Camote horneado
+  "167763": [20, "g"], // Tamarindo (pulpa natural)
+  "167746": [1, "pieza"], // Limón amarillo sin cáscara
+  "168153": [1, "pieza"], // Kiwi verde pelado
+  "167750": [1, "pieza"], // Tuna
+  "168164": [40, "g"], // Pasas doradas
+  "170172": [1, "cucharada"], // Leche de coco sin azúcar (pulpa exprimida)
+};
